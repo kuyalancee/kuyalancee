@@ -18,7 +18,7 @@ Here are some ideas to get you started:
     <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=6F78F7&center=true&vCenter=true&width=439&lines=Hi%2C+I'm+Lance+%3AD" alt="Typing SVG" /></a>
 </p>
 
-- 🔭 I’m currently working on OrgMatcher: an NLP-based program that matches students to relevant organizations at UNT based on their interests
+- 🔭 I’m currently working on various projects involving automation using Python
 - 🌱 I’m currently learning more about backend engineering
 - 👯 I’m looking to collaborate on C++ related-projects  
 
@@ -33,10 +33,6 @@ Here are some ideas to get you started:
   </a>
 </p>
 
-<!-- https://github.com/Ashutosh00710/github-readme-activity-graph -->
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kuyalancee&theme=github-compact&hide_border=true&area=true&custom_title=Activity%20Graph&" alt="activity graph" title="activity graph"/>
-</p>
 
 <div align="center">
   <h4>LeetCode 😭</h4>
