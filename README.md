@@ -35,7 +35,7 @@ Here are some ideas to get you started:
 
 
 <div align="center">
-  <h4>LeetCode 😭</h4>
+  <h2>LeetCode 😭</h2>
     <img src="https://leetcard.jacoblin.cool/anabu?theme=dark&font=NTR&ext=heatmap" />
 </div>
 <br />
