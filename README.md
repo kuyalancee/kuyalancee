@@ -34,21 +34,6 @@ Here are some ideas to get you started:
 </p>
 
 
-<div align="center">
-  <h2>LeetCode 😭</h2>
-    <img src="https://leetcard.jacoblin.cool/anabu?theme=dark&font=NTR&ext=heatmap" />
-</div>
-<br />
-
-<!-- https://github.com/LelouchFR/skill-icons -->
-<p align="center">
-  <a href="https://go-skill-icons.vercel.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=cpp,c,py,js" height="40" /> <br />
-  </a>
-  <a href="https://go-skill-icons.vercel.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=numpy,pandas,matplotlib,opencv,scikitlearn,react,fastapi" height="40" /> <br />
-  </a>
-  <a href="https://go-skill-icons.vercel.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=vscode,linux,git,cmake,jupyter,figma" height="40" />
-  </a>
-</p>
+<!-- https://github.com/anmol098/waka-readme-stats -->
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
