@@ -36,10 +36,6 @@ Here are some ideas to get you started:
 
 <!-- https://github.com/anmol098/waka-readme-stats -->
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-108%20hrs%2020%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-26%20hrs%2045%20mins-blue?style=flat)
-
 📊 **This Week I Spent My Time On** 
 
 ```text
@@ -67,29 +63,6 @@ Unknown Project          17 mins             █░░░░░░░░░░�
 Windows                  8 hrs 7 mins        █████████████████████████   100.00 % 
 ```
 
-🤖 **AI Coding This Week** 
 
-```text
-⏱ AI Coding Time: 7 hrs 14 mins (89.1%)
-
-✍️ 469 lines written by AI, 102 lines written by hand (82.14% AI-written)
-
-🔤 1,688,677 Input Tokens, 359,428 Output Tokens
-
-💵 $82.08 Estimated AI Cost This Week
-
-🧠 7 AI Sessions, 51 AI Prompts
-
-GPT                      470 lines           █████████████████████████   100.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 82.14% of written lines came from AI
-📝 Concise Prompter — average 288 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 19.1% of changed lines were hand-edited
-```
-
-
- Last Updated on 15/12/2026 05:28:01 UTC
+ Last Updated on 15/12/2026 05:32:03 UTC
 <!--END_SECTION:waka-->
