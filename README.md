@@ -42,27 +42,26 @@ Here are some ideas to get you started:
 🕑︎ Time Zone: America/Chicago
 
 💬 Programming Languages: 
-Markdown                 5 hrs 25 mins       █████████████████░░░░░░░░   66.70 % 
-Other                    2 hrs 19 mins       ███████░░░░░░░░░░░░░░░░░░   28.58 % 
-Luau                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.16 % 
-YAML                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.94 % 
-Git Config               4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
+Markdown                 3 hrs 2 mins        █████████░░░░░░░░░░░░░░░░   37.03 % 
+Python                   1 hr 59 mins        ██████░░░░░░░░░░░░░░░░░░░   24.20 % 
+Other                    1 hr 21 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.58 % 
+Luau                     53 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.85 % 
+YAML                     38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.77 % 
 
 🔥 Editors: 
-Codex Vscode             5 hrs 10 mins       ████████████████░░░░░░░░░   63.68 % 
-VS Code                  2 hrs               ██████░░░░░░░░░░░░░░░░░░░   24.72 % 
-Antigravity Desktop      56 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.60 % 
+Codex Vscode             4 hrs 34 mins       ██████████████░░░░░░░░░░░   55.64 % 
+VS Code                  2 hrs 41 mins       ████████░░░░░░░░░░░░░░░░░   32.70 % 
+Antigravity Desktop      57 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.66 % 
 
 🐱‍💻 Projects: 
-anime_slop_1             6 hrs 36 mins       ████████████████████░░░░░   81.24 % 
-whatnot_givvy_macro      44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.11 % 
-setup_test               29 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.04 % 
-Unknown Project          17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
+anime_slop_1             4 hrs 6 mins        ████████████░░░░░░░░░░░░░   49.98 % 
+whatnot_givvy_macro      3 hrs 35 mins       ███████████░░░░░░░░░░░░░░   43.75 % 
+kuyalancee               30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.26 % 
 
 💻 Operating System: 
-Windows                  8 hrs 7 mins        █████████████████████████   100.00 % 
+Windows                  8 hrs 13 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 15/12/2026 05:39:28 UTC
+ Last Updated on 20/12/2026 03:42:42 UTC
 <!--END_SECTION:waka-->
